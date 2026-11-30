@@ -16,7 +16,7 @@ Root-level files include:
 
 | # | Folder | Contents |
 | :--- | :--- | :--- |
-| 1 | `Ant Colony Optimization` | Colab notebook (`AntColonyOptimization.ipynb`), observation PDF (`Observation 3.pdf`), and `Research Paper Link` |
+| 1 | `Ant Colony Optimization` | Google Colab notebook (`.ipynb`), observation book PDF, and `Research Paper Link` |
 | 2 | `Cuckoo Search` | Google Colab notebook (`.ipynb`), observation book PDF, and `Research Paper Link` |
 | 3 | `Gene Expression Algorithm` | Google Colab notebook (`.ipynb`), observation book PDF, and `Research Paper Link` |
 | 4 | `Genetic Algorithm` | Google Colab notebook (`.ipynb`), observation book PDF, and `Research Paper Link` |
